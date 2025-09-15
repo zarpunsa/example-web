@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Homepage</title>
+    <style>
+        /* Navbar color */
+        .navbar {
+            background-color: white;
+            border-bottom: 10px solid #00A2B9;
+        }
+
+        .navbar-nav .nav-link {
+            color: #00A2B9;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #00A2B9;
+        }
+
+        .navbar-brand {
+            color: #00A2B9;
+        }
+
+        .navbar-brand:hover {
+            color: #00A2B9;
+        }
+
+       /* Button for dropdown items */
+        .dropdown-toggle::after {
+        display: none;
+        }
+        .dropdown-item:hover {
+            background-color: #00A2B9;
+            color: white;
+        }
+        /* Logo size */
+        .navbar-logo {
+            width: 60px;
+            height: 60px;
+            margin-right: 2px;
+        }
+
+        /* Garis putih vertikal di antara item "Others" */
+        .nav-item.others {
+            position: relative;
+            padding-left: 10px;
+        }
+
+        .nav-item.others::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            height: 20px;
+            width: 2px;
+            background-color: #00A2B9;
+            transform: translateY(-50%);
+        }
+
+        
+        .nav-item.others:first-of-type::before {
+            display: none;
+        }
+
+        .dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: 0;
+    display: none;
+    position: absolute;
+}
+
+.dropdown-submenu:hover .dropdown-menu {
+    display: block;
+}
+
+    </style>
+</head>
+<body style="background-color: white;">
+    <!--Nav section-->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+          <img src="assets/logo_pln.jpg" alt="Logo" class="navbar-logo" >
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+               <!-- Iseng nyoba nyoba -->
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9" >
+                    Maturnity Level
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <!-- Sumatra -->
+                    <li class="dropdown-submenu">
+                        <a class="dropdown-item dropdown-toggle" href="#">Sumatera Kalimantan</a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1iDY3lpGH2P75oMUOva9RmCrQm55jG6hp/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Aceh</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1N5gH6uWjZc07TGjrgW7VYY7Va1nFhIiO/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Sumatera Utara</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1LT6z6fqRmV0jvPZ2N_TbtWxWfFyS5-tz/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Sumatera Barat</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1hYQYBOlymTxHkJubJkswMD_1X19Wkg1-/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Riau dan Kepulauan Riau</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1Cj_pT97LwzokOnv5dPOVAEPls0QLOmkC/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Sumatera Selatan, Jambi, dan Bengkulu</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1q5adwRjFqNCke2f-BstejixXEmXqhbyM/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Lampung</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1d4lyy80SVQZveDsVcYurONor-jQD1krk/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Kalimantan Barat</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1l37NCW6JsbieczUbCB_N-RzQlJGAt9Im/view?usp=drive_link" target="_blank">Unit Induk Distribusi (UID) Kalimantan Selatan dan Kalimantan Tengah</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1_x5HxdD-ApcS3Wl-0yNalBkPqMRhadyC/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Kalimantan Timur dan Kalimantan Utara</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/19drDvzwj0RCCim0RlkZCtFP5JT0aWYmC/view?usp=drive_link" target="_blank">Unit Induk Wilayah (UIW) Bangka Belitung</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1N5gH6uWjZc07TGjrgW7VYY7Va1nFhIiO/view?usp=drive_link" target="_blank">Unit Induk Penyaluran Dan Pusat Pengatur Beban (UIP3B) Sumatera</a></li>
+
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1-HTZTevSn18qObCOcsJBD_iYBqUkXVZ1/view?usp=drive_link" target="_blank">Unit Induk Penyaluran Dan Pusat Pengatur Beban (UIP3B) Kalimantan</a></li>
+
+                          </ul>
+                    </li>
+                    <!-- Jawa -->
+                    <li class="dropdown-submenu">
+                        <hr class="dropdown-divider">
+                        <a class="dropdown-item dropdown-toggle" href="#">Jawa, Madura, Bali </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1N-gbd3GHd6dppNdRJdazRlCNdpppgFqA/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Jakarta Raya</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/12ha_-k5NSttd3X_a2pM8r_5bNElpofu-/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Banten</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1mAwG1kTyKRCaG_3LukKZ1uL5ojW4tlUw/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Jawa Barat</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/12sy-MzINViNsRLL2_9IxJT2nIN69Pkip/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Jawa Tengah dan D.I. Yogyakarta</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1ktVMU9DfQwrs5dagl_GKCtq6GhKuaLko/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Jawa Timur</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1zkU5w7TQ1dedW96g0E09JOLczcTomUZS/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Bali</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1DAEuq2WTBXJljwo3drvuJEgWmYV27rEY/view?usp=sharing" target="_blank">Unit Induk Pusat Pengatur Beban (UIP2B) Jawa, Madura, dan Bali</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1nARGRBHgbUHeh6pEX9Qo_53n91dBLslH/view?usp=sharing" target="_blank">Unit Induk Transmisi (UIT) Jawa Bagian Barat</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/12sy-MzINViNsRLL2_9IxJT2nIN69Pkip/view?usp=sharing" target="_blank">Unit Induk Transmisi (UIT) Jawa Bagian Tengah</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1zqZh61JiiEXWGfhLz5LAvPciv4FD_Kdr/view?usp=sharing" target="_blank">Unit Induk Transmisi (UIT) Jawa Bagian Timur dan Bali</a></li>
+                          </ul>
+                    </li>
+                    <!-- Sulmapana -->
+                    <li class="dropdown-submenu">
+                        <hr class="dropdown-divider">
+                        <a class="dropdown-item dropdown-toggle" href="#">Sulawesi, Maluku, Papua, Nusa</a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1YnvFWWgPMByT9TIkM-qYsHGgcERitiZ4/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Sulawesi Utara, Sulawesi Tengah, dan Gorontalo</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1i1O-ekAjS5JAj--iu1zprTbJnSSLsSpe/view?usp=sharing" target="_blank">Unit Induk Distribusi (UID) Sulawesi Selatan, Sulawesi Tenggara, dan Sulawesi Barat</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1f2A3FTqqWUuPPNyhgambI1rYCQ1eDuTh/view?usp=sharing" target="_blank">Unit Induk Wilayah (UIW) Maluku dan Maluku Utara</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1DhdPKHMIs12p0AQD0dgVZl0sG1VLrsX2/view?usp=sharing" target="_blank">Unit Induk Wilayah (UIW) Papua dan Papua Barat</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1tdXxYH4kGjEegWzBXAzpgSZwKENWFKdV/view?usp=sharing" target="_blank">Unit Induk Wilayah (UIW) Nusa Tenggara Barat</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1jEkWeevLwF5tmPPYrn9DSNd1mhLg2t24/view?usp=sharing" target="_blank">Unit Induk Wilayah (UIW) Nusa Tenggara Timur</a></li>
+                          <li><a class="dropdown-item" href="https://drive.google.com/file/d/1fyv9fHwHvAJZSWrj2DyDsk6zVM1mtR38/view?usp=sharing" target="_blank">Unit Induk Penyaluran Dan Pusat Pengatur Beban (UIP3B) Sulawesi</a></li>
+                          </ul>
+                    </li>
+                     <!-- Pusat -->
+                     <li class="dropdown-submenu">
+                      <hr class="dropdown-divider">
+                      <a class="dropdown-item dropdown-toggle" href="#">UIP & Pusat-Pusat </a>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1gC-rQ235z4kwcgwJ853Kc_eqNJO1N-Ww/view?usp=sharing" target="_blank">Unit Induk Pembangkitan (UIK) Tanjung Jati B</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1FHgsHKUit4-zkKgibE9VwAqE9MSg8Hly/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Sumatera Bagian Utara</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1pB5BO04I_9gsgMd1LitE2PEL7SyUtotd/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Sumatera Bagian Tengah</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/15g1e-WXp_6qt7AQ_4FIoE642zAZzXN0o/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Sumatera Bagian Selatan</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1Nj7L_rUj34tHPgZwtplJs7qQzC1y0Aqm/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Kalimantan Bagian Barat</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/18v5Mb-opf5GlWPcxWv3JM1Kh8XIGHnqO/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Kalimantan Bagian Timur</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1RUIEWCDP3PgZ5gCPOeF7_EPpGE_93sdS/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Sulawesi</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1y022vE0SLhQkbMGB8_NjtQJvULqiYMy-/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Jawa Bagian Barat</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/12xNOWAyV-EAP1GaJR4OgsmzcBknSavRV/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Jawa Bagian Tengah</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/17yAtNF2veqhwPmtYyGTzy0HBXB_IQ9Gt/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Jawa Bagian Timur dan Bali</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/17uamC66P8J3JN6PbAMXHWyemKnYX-e5i/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Nusa Tenggara</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1x1brtd5d2X2dAT8HBkXYrMQd26Alcp1t/view?usp=sharing" target="_blank">Unit Induk Pembangunan (UIP) Maluku dan Papua</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/10D2Q85qzAkl_yovg5EA3wE_6C5HFHYpS/view?usp=sharing" target="_blank">Pusat Pemeliharaan Ketenagalistrikan (PUSHARLIS)</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1JoVfQLAQWuGDSMwAAJwlsZMDuFgTfToI/view?usp=sharing" target="_blank">Pusat Manajemen Proyek (PUSMANPRO)</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1lULtQM3366t9u7VtRw-CiA4mV7rzuCwL/view?usp=sharing" target="_blank">Pusat Sertifikasi (PUSERTIF)</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1XdyGIZwmi_Q_wdfrTfZBr8n-M4x4Wyfz/view?usp=sharing" target="_blank">Pusat Penelitian Dan Pengembangan Ketenagalistrikan (PUSLITBANG)</a></li>
+                        <li><a class="dropdown-item" href="https://drive.google.com/file/d/1Ua_-qKEwOzac8glJGp0a4P5KfgSMKjvW/view?usp=sharing" target="_blank">Pusat Pendidikan Dan Pelatihan (PUSDIKLAT)</a></li>
+                        </ul>
+                  </li>
+                </ul>
+            </li>
+             <!-- Eh berhasil deng :v -->
+            <!-- Matlev beress -->
+            
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9">
+                  Sertifikasi Eksternal
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" style="color: #00A2B9;">Barkam Polri</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1VFYACP0F4sSVcEZdwttb6BvD6kHjrmmq/view?usp=sharing" target="_blank">PT PLN (Persero) Kantor Pusat</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1rlodGrb8C5iPxy3K3E_w0AmPey0WW1wD/view?usp=sharing" target="_blank">PT PLN (Persero) GI Banyuwangi, GI Gilimanuk, CH Ketapang, CH Gilimanuk, SKLT Jawa Bali</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1j3XVtMUqUbCR-dZCv2b0tiJBp5V-_B6Z/view?usp=sharing" target="_blank">PT PLN (Persero) GI & PLTU INDRAMAYU</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1RhWsYhGq89ve6ubsBukHQePh85hjWoew/view?usp=sharing" target="_blank">PT PLN (Persero) UIW NTB - UP3B Mataram</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1D8CC2g1fDmAjyfSrm9lCahhpWfwgYyEZ/view?usp=sharing" target="_blank">PT PLN (Persero) UID Kalimantan Barat - UP2D Pontianak</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1RhWsYhGq89ve6ubsBukHQePh85hjWoew/view?usp=sharing" target="_blank">PT PLN (Persero) UIP3B Sumatera - Sumatera Control Center</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1RKCM7WIu_PVHnkS3cciQBnH6hPAhhO6-/view?usp=sharing" target="_blank">PT PLN (Persero) UID Jaya - UP2D Jakarta</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1dun78o8blUCc4-TgxuaQ2CCRlqgbAgYh/view?usp=sharing" target="_blank">PT PLN (Persero) UID Jaya - UP2D Banten</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/15R98BF-sLmYrh_VoZNUscX1aDU-84U2f/view?usp=sharing" target="_blank">PT PLN (Persero) UIP2B Jamali & UIT JBB</a></li>
+                  <li><a class="dropdown-item" href="https://drive.google.com/file/d/1h38Z7vB4x1ArqjfCfEbGRUqCCT9hUOTq/view?usp=sharing" target="_blank">PT Nusantara Power PLTGU Muara Karang</a></li>
+                </ul>
+              </li>
+              <!-- Sertif Eks beress -->
+
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9">
+                  Sertifikat Kompetensi
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" style="color: #00A2B9;">Sistem Manajemen Pengamanan</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vRqpoO-sf2I7n0rGcjeUvjSlY98jjxgushKgGLgDOFJxTiqQf0bl2LjRvf7Y3Xl_g/pubhtml?gid=264716229&single=true" target="_blank">SERTIFIKASI AUDITOR SMP</a></li>
+                  <li><a class="dropdown-item" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vRqpoO-sf2I7n0rGcjeUvjSlY98jjxgushKgGLgDOFJxTiqQf0bl2LjRvf7Y3Xl_g/pubhtml?gid=267484086&single=true" target="_blank">GADA UTAMA</a></li>
+                  
+                </ul>
+              </li>
+              <!-- Sertif Kom beress -->
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="https://docs.google.com/spreadsheets/d/1jRAEI46zClXIBLAxmf3gFeNmHZqJi2Pv/edit?usp=sharing&ouid=106581807640641210098&rtpof=true&sd=true" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9" >
+                  Jasa Pengamanan
+                </a>
+                </li>
+               <!-- Jasa pengamanan belum beress -->
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9">
+                  Audit Internal
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" style="color: #00A2B9;">Obvitnas Sistem Manajemen Pengamanan</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS5kKAwW4aCfgld--oVww7PBGnXjS0DyJSaiC45xCYWDo5rlJ0yYiFIipnWnPFWRA/pubhtml?gid=341827706&single=true" target="_blank">Tahun 2023</a></li>
+                  <li><a class="dropdown-item" href="https://docs.google.com/spreadsheets/d/e/2PACX-1vS5kKAwW4aCfgld--oVww7PBGnXjS0DyJSaiC45xCYWDo5rlJ0yYiFIipnWnPFWRA/pubhtml?gid=1880024369&single=true" target="_blank">Tahun 2024</a></li>
+               </ul>
+              </li>
+              <!-- Audit blm beress -->
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9">
+                  BUJP
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="contact/index.html">Contact</a></li>
+                  <li><a class="dropdown-item" href="gallery/index.html">Gallery</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="project/index.html">Project</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown others">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"style="color:#00A2B9">
+                  Lapor Insiden 
+
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="contact/index.html">Contact</a></li>
+                  <li><a class="dropdown-item" href="gallery/index.html">Gallery</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="project/index.html">Project</a></li>
+                </ul>
+              </li>
+            </ul>
+      
+
+          </div>
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#" style="position: absolute; top: 10px; right: 10px;" style="color:#00A2B9">
+               <img src="assets/logo_hsse.png" alt="Logo" class="navbar-logo">
+            </a>
+        </div>
+      </nav>
+    <!--end nav-->
+
+    <!--First Layout-->
+    <div class="container-fluid" style="background-color: white;">
+      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/carousel 1.jpg" class="d-block w-100" alt="..." style="object-position: cover; height: auto;">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/carousel 2.jpg" class="d-block w-100" alt="..." style="object-fit: cover; height: auto;">
+          </div>
+          <div class="carousel-item">
+            <img src="assets/carousel 3.jpg" class="d-block w-100" alt="..." style="object-fit: cover; height: auto;">
+          </div>
+        </div>
+      </div>
+      <div class="row text-center align-items-center mt-4">
+        <div class="col-12">
+          <img src="assets/logo_hsse.png"  width="150" height="150"/>
+          <h2><span style="color: #00b94d;"> H</span><span style="color: #00a2b9;">ealth</span> <span style="color: #00b94d;">S</span><span style="color: #00a2b9;">afety</span> <span style="color: #00b94d;"> S</span><span style="color: #00a2b9;">ecurity</span><span style="color: #00b94d;"> E</span><span style="color: #00a2b9;">nverioment  </span></h2>
+          <p>Hello, let's know HSSE more ^^</p>
+          <p>HSSE Merupakan salah satu divisi di PLN yang menaungi bagian keselamatan, keamanan, dan lingkungan...</p>
+        </div>
+      </div>
+    </div>
+<footer style="background-color: #00A2B9;" class="text-white text-center text-lg-start mt-4">
+
+          <hr style="border: 2px solid #00A2B9; margin: 0;">
+
+          <div class="container p-4">
+              <div class="text-center">
+                  <ul class="copyright list-unstyled">
+                      <li>&copy; HSSE. All rights reserved.</li>
+                      <li>Design: Institut Teknologi PLN</li>
+                      <li>
+                          <a href="https://www.instagram.com/divisi_hsse_pln/" class="text-white">
+                              <img src="assets/Instagram-logo.png" alt="Instagram Logo" style="width: 20px; height: 20px; vertical-align: middle;"/> divisi_hsse_pln
+                          </a>
+                      </li>
+
+                  </ul>
+
+              </div>
+          </div>
+      </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
